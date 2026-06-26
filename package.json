@@ -126,7 +126,7 @@
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-deprecation": "^3.0.0",
     "eslint-plugin-prettier": "^5.5.1",
-    "eslint-plugin-sonarjs": "^3.0.4",
+    "eslint-plugin-sonarjs": "^4.1.0",
     "husky": "^9.1.7",
     "lint-staged": "^16.1.2",
     "pg": "^8.16.3",
